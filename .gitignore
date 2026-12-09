@@ -1,0 +1,9 @@
+# Secrets stay out of git
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
